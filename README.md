@@ -470,45 +470,22 @@ Sunday                   97773 commits       ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Madrid
 
 💬 Programming Languages: 
-Other                    9 hrs 39 mins       █████████████████░░░░░░░░   68.03 % 
-Markdown                 2 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   19.18 % 
-TypeScript               1 hr 48 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.79 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Claude Code              14 hrs 11 mins      █████████████████████████   100.00 % 
-VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-alma-front-design        12 hrs 41 mins      ██████████████████████░░░   89.48 % 
-localhost                1 hr 20 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.50 % 
-github-legrand           8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
-alma-ai-framework        0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
-docs                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    14 hrs 11 mins      █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 11 mins (100.0%)
-
-✍️ 72 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 5,445,704 Input Tokens, 1,173,120 Output Tokens
-
-💵 $77.02 Estimated AI Cost This Week
-
-🧠 3 AI Sessions, 160 AI Prompts
-
-Sonnet                   81 lines            █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,173 characters per prompt
-🔁 Iterative Prompter — average 53 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in JavaScript** 
